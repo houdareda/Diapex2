@@ -1,0 +1,566 @@
+/* Font Files */
+
+@font-face {
+  font-family: mainFont;
+  src: local("mainFont"), url("mainFont.ttf");
+}
+
+
+/* main css */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  direction: rtl;
+}
+
+body , html{
+  font-family: mainFont, sans-serif;
+}
+
+a{
+  text-decoration: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+li{
+  list-style: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+input, button{
+  border: none;
+  outline: none;
+}
+
+
+
+/* error form style */ 
+
+#error {
+  position: relative;
+  top: -5px;
+  color: red;
+  font-size: 14px;
+  width: max-content;
+  margin: 0 auto;
+  padding: 0 5px 3px;
+  background: #fcfefe;
+  border-radius: 3px;
+  border: 1px solid red;
+  line-height: 1.2;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+#error.active {
+  opacity: 1;
+}
+
+
+/* button */
+
+.btn_img {
+  width: 55%;
+  margin: 0 auto;
+  padding: 4px 0 10px;
+}
+
+.div_btn{
+  text-align: center;
+}
+.div_btn .btn{
+  font-family: mainFont, sans-serif;
+  font-size: 28px;
+  padding: 1px 38px;
+  color: #fff;
+  background: linear-gradient(#152A1D, #0f1e15);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #5858586b;
+  cursor: pointer;
+}
+
+@media (min-width:576px){
+  .btn_img{
+    width: 280px;
+  }
+}
+
+
+/* ================== */
+/* Start hero Section */
+
+.hero .top_img{
+  position: relative;
+}
+
+.hero .top_img .btn_img{
+  position: absolute;
+  width: 27%;
+  bottom: 2%;
+  right: 2%;
+  margin-bottom: 0;
+}
+
+.hero .content{
+background:#111310 ;
+  padding-top: 10px;
+  text-align: center;
+}
+.hero ul li{
+  font-size: 5vw;
+  line-height: 1.4;
+  padding: 7px 0 10px;
+  color: #121614;
+  margin: 0 auto 12px;
+  width: 95%;
+  border-radius: 20px 0px 20px 0px;
+}
+.hero ul li.green{
+  background: linear-gradient(to left ,#4FB274 , #4FB274);
+}
+.hero ul li.white{
+  background: linear-gradient(to left ,#F6F6F4 , #F6F6F4);
+}
+
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+  .hero ul li,
+  .hero ul li.last {
+    font-size: 28px;
+  }
+}
+
+/* ==========  md ≥ 768px  ========== */
+@media (min-width:768px){
+.hero ul li{
+  width: 90%;
+}
+.hero{
+  background: #111310;
+}
+}
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+.flex{
+  display: flex;
+}
+.hero{
+  width: 50%;
+}
+
+.hero ul li,
+.hero ul li.last{
+  font-size: 1.8vw;
+  width: 80%;
+}
+.hero .top_img {
+  margin-top: -3.7vw;
+}
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1200px){
+  .hero .top_img{
+    margin-top: -3.7vw;
+    
+  }
+
+      .hero .top_img {
+        margin-top: -1vw;
+    }
+}
+@media (min-width:1400px){
+   .hero .top_img {
+        margin-top: -1.5vw;
+    }
+
+}
+
+/* End hero Section */
+/* ================== */
+
+
+/* ================== */
+/* Start results Section */
+
+.results{
+  position: relative;
+}
+.results .btn_img{
+  position: absolute;
+  bottom: 3%;
+  margin-bottom: 0;
+  padding-bottom: 0px;
+  left: 3%;
+  width: 50%;
+}
+
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+
+}
+
+/* ==========  md ≥ 768px  ========== */
+@media (min-width:768px){
+
+}
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+.results{
+  width: 50%;
+}
+
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1200px){
+
+}
+
+@media (min-width:1500px){
+
+}
+/* End results Section */
+/* ================== */
+
+
+/* ================== */
+/* Start doctor Section */
+
+.doctor{
+    background: #163D2E;
+      padding: 10px 0;
+        position: relative;
+}
+.doctor .btn_img{
+  position: absolute;
+  bottom: 2.5%;
+  margin-bottom: 0;
+  padding-bottom: 5px;
+  left: 5%;
+  width: 41%;
+}
+
+
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+
+}
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+
+  .doctor{
+    width: 50%;
+  }
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1200px){
+
+}
+
+/* End doctor Section */
+/* ================== */
+
+
+/* ================== */
+/* Start how_work Section */
+
+.how_work{
+  position: relative;
+}
+.how_work .btn_img{
+  position: absolute;
+  bottom: -3%;
+  margin-bottom: 0;
+  padding-bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+}
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+
+}
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+  .how_work{
+    width: 50%;
+
+  }
+
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1200px){
+
+}
+
+
+/* End how_work Section */
+/* ================== */
+
+
+
+
+
+
+
+
+
+/* ================== */
+/* Start form_section Section */
+
+
+/* top form section */
+
+
+.form_section .delvery_text{
+  padding: 14px 0;
+}
+
+.form_section .delvery_text p {
+  color: #fff;
+  text-align: center;
+  font-size: 6.5vw;
+  line-height: 1;
+}
+.form_section .delvery_text p.bg{
+  background: linear-gradient(to left,#486C4E, #689771);
+  padding: 2px 8px 8px;
+  width: max-content;
+  margin: 5px auto;
+}
+
+
+/* form */
+
+.form_section .container_form{
+  background: linear-gradient(#0F1714,#0F1714);
+}
+
+.form_section .sm-p {
+  font-size: 2.4vw;
+  text-align: center;
+  line-height: 1.5;
+  color: #e6e7e6;
+  padding: 7px 0;
+}
+
+
+.form_section form{
+  background: linear-gradient(to left,#50B375, #4FB274);
+  text-align: center;
+  width: 95%;
+  margin: 0 auto ;
+  border-radius: 18px;
+  box-shadow: 5px 5px 8px #00000027;
+  padding-bottom: 15px;
+}
+.form_section .top_form{
+  padding: 12px 0;
+}
+.form_section .top_form p{
+  font-size: 5vw;
+  line-height: 1.3;
+  color: #fbfdfd;
+}
+.form_section form .input_div{
+  position: relative;
+  width: 95%;
+  margin: 0 auto;
+  margin-bottom: 12px;
+  }
+
+.form_section form .input_div svg{
+  position: absolute;
+  width: 30px;
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+}
+
+.form_section form .input_div .icon_Phone{
+  transform:translateY(-50%) scaleX(-1);
+}
+
+
+.form_section form input{
+  width: 100%;
+  padding: 15px 40px 15px 10px;
+  font-size: 18px;
+  box-shadow: 5px 5px 8px #00000031;
+  text-align: right;
+  font-family: sans-serif;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: 0.3s ease-in;
+}
+.form_section form input:focus {
+  border-color: #68E03E;
+}
+
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+.form_section .delvery_text p{
+  font-size: 6vw;
+}
+.form_section .sm-p{
+  font-size: 2.5vw;
+}
+.form_section .top_form p{
+  font-size: 4.8vw;
+}
+.form_section form .input_div{
+  width: 90%;
+}
+}
+
+
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+.form_section{
+  display: flex;
+}
+.form_section .price{
+  width: 50%;
+}
+
+.form_section .container_form{
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.form_section form{
+  width: 90%;
+}
+.form_section .delvery_text p{
+  font-size: 30px;
+}
+.form_section .sm-p{
+  font-size: 13.5px;
+}
+.form_section .top_form p{
+  font-size: 24px;
+}
+}
+
+/* ==========  xl ≥ 1200px  ========== */
+@media (min-width:1200px){
+.form_section form{
+  width: 80%;
+  padding: 25px 20px 30px;
+  width: max-content;
+  min-width: 600px;
+}
+
+
+}
+
+/* End form_section Section */
+/* ================== */
+
+
+
+
+/* ================== */
+/* Start footer Section */
+
+.footer{
+  background: #0F1714;
+  padding-top: 15px;
+  padding-bottom: 10px;
+}
+.footer .boxs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 94%;
+  margin: 0 auto;
+  
+}
+
+.footer .boxs .box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  width: 33.3%;
+}
+
+.footer .boxs .box img {
+  height: 24px;
+  width: auto;
+}
+
+.footer .boxs .box p {
+  font-size: 2.4vw;
+  line-height: 1.5;
+  color: #e6e7e6;
+}
+
+/* ==========  Responsive Design  ========== */
+/* ==========  sm ≥ 576px  ========== */
+@media (min-width:576px){
+.footer .boxs .box img{
+  height: 28px;
+}
+}
+
+/* ==========  lg ≥ 992px  ========== */
+@media (min-width:992px){
+  .footer .boxs .box{
+    gap: 20px;
+  }
+.footer .boxs .box img{
+  height: 40px;
+}
+.footer .boxs .box p{
+  font-size: 18px;
+}
+.footer.bot_footer{
+  display: flex;
+  background: #121a22;
+}
+}
+
+/* End footer Section */
+/* ================== */
